@@ -46,5 +46,6 @@ jobs:
           path: |
             sakarya.html
             tvf.html
+            fikstur.json
           retention-days: 3
           

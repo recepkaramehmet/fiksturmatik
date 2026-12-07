@@ -1,0 +1,40 @@
+name: Fiksturmatik Otomatik Guncelleme
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  kaynak-kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sakarya kaynak baglantisi
+        run: |
+          curl --fail --location --retry 2 --max-time 60 \
+            'https://sakarya.voleyboliltemsilciligi.com/Misafir' \
+            -o sakarya.html
+          test -s sakarya.html
+          echo "Sakarya kaynak erisimi basarili"
+
+      - name: TVF kaynak baglantisi
+        run: |
+          curl --fail --location --retry 2 --max-time 60 \
+            'https://tvf.org.tr/' \
+            -o tvf.html
+          test -s tvf.html
+          echo "TVF kaynak erisimi basarili"
+
+      - name: Kaynak dosyalarini sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: fikstur-kaynaklari
+          path: |
+            sakarya.html
+            tvf.html
+          retention-days: 3
+          

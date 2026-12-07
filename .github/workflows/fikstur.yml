@@ -13,8 +13,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python kutuphanesini kur
+        run: pip install beautifulsoup4
+
       - name: Sakarya kaynak baglantisi
-        run: |
+        run: | 
           curl --fail --location --retry 2 --max-time 60 \
             'https://sakarya.voleyboliltemsilciligi.com/Misafir' \
             -o sakarya.html
@@ -28,7 +37,8 @@ jobs:
             -o tvf.html
           test -s tvf.html
           echo "TVF kaynak erisimi basarili"
-
+      - name: Fikstur verilerini aktar
+        run: python veri_aktar.py
       - name: Kaynak dosyalarini sakla
         uses: actions/upload-artifact@v6
         with:

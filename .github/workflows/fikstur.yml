@@ -6,7 +6,7 @@ on:
     - cron: '7,37 * * * *'
 
 permissions:
-  contents: read
+  contents: write 
 
 jobs:
   kaynak-kontrol:
@@ -48,4 +48,14 @@ jobs:
             tvf.html
             fikstur.json
           retention-days: 3
-          
+      - name: Fikstur verilerini kaydet
+        run: |
+          git config user.name "Fiksturmatik Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add fikstur.json
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok"
+          else
+            git commit -m "Otomatik fikstur guncelleme"
+            git push
+          fi   

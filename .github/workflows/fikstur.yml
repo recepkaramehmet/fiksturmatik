@@ -30,7 +30,7 @@ jobs:
           echo "TVF kaynak erisimi basarili"
 
       - name: Kaynak dosyalarini sakla
-        uses:uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v6
         with:
           name: fikstur-kaynaklari
           path: |

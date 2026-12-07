@@ -24,13 +24,13 @@ jobs:
       - name: TVF kaynak baglantisi
         run: |
           curl --fail --location --retry 2 --max-time 60 \
-            'https://tvf.org.tr/' \
+            'https://tvf.org.tr/lig-fikstur/kadinlar-2-ligi' \
             -o tvf.html
           test -s tvf.html
           echo "TVF kaynak erisimi basarili"
 
       - name: Kaynak dosyalarini sakla
-        uses: actions/upload-artifact@v4
+        uses: uses: actions/upload-artifact@v6
         with:
           name: fikstur-kaynaklari
           path: |

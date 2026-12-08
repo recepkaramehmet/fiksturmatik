@@ -1,0 +1,20 @@
+name: TVF Puan Durumu Testi
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/tvf-puan-test.yml'
+      - 'tvf_puan_test.py'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4
+      - run: python tvf_puan_test.py

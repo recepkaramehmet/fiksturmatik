@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-09T04:18:01.286925+00:00",
+  "guncelleme": "2026-12-09T18:21:04.225498+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -39,11 +39,11 @@
       "Salon": "Atatürk Ss",
       "Saat": "18:30",
       "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü A",
-      "A": "",
-      "B": "",
+      "A": "3",
+      "B": "0",
       "Misafir (B)": "Kargenç Çevre Ve Spor Kulübü A",
-      "Set Sonuçları": "",
-      "Dk.": "",
+      "Set Sonuçları": "(25-18) (25-18) (25-13)",
+      "Dk.": "84",
       "C": "B",
       "Küme": "KKSL",
       "Ktg": "KK",
@@ -55,11 +55,11 @@
       "Salon": "Atatürk Ss",
       "Saat": "20:30",
       "Ev Sahibi (A)": "Serdivan Belediyesi Spor Kulübü A",
-      "A": "",
-      "B": "",
+      "A": "3",
+      "B": "0",
       "Misafir (B)": "Serdivan Belediyesi Spor Kulübü B",
-      "Set Sonuçları": "",
-      "Dk.": "",
+      "Set Sonuçları": "(25-23) (25-21) (25-21)",
+      "Dk.": "90",
       "C": "B",
       "Küme": "KKSL",
       "Ktg": "KK",
@@ -198,17 +198,7 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "1954 Hendek Spor Kulübü A",
-      "O": "0",
-      "G": "0",
-      "M": "0",
-      "A": "0",
-      "V": "0",
-      "P": "0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Alaağaçspor Kulübü B",
+      "Takım Adı": "Alaağaçspor Kulübü",
       "O": "0",
       "G": "0",
       "M": "0",
@@ -228,17 +218,7 @@
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "0",
-      "G": "0",
-      "M": "0",
-      "A": "0",
-      "V": "0",
-      "P": "0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
       "O": "0",
       "G": "0",
       "M": "0",
@@ -249,6 +229,26 @@
     {
       "Logo": "",
       "Takım Adı": "Sakarya Gelişim Spor Kulübü C",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Saraçhane 54 Spor Kulübü",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
       "O": "0",
       "G": "0",
       "M": "0",

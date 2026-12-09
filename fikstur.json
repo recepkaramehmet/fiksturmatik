@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T19:27:55.048142+00:00",
+  "guncelleme": "2026-12-09T04:18:01.286925+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -198,43 +198,63 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
-      "O": "6",
-      "G": "6",
+      "Takım Adı": "1954 Hendek Spor Kulübü A",
+      "O": "0",
+      "G": "0",
       "M": "0",
-      "A": "18",
-      "V": "2",
-      "P": "17"
+      "A": "0",
+      "V": "0",
+      "P": "0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü A",
-      "O": "6",
-      "G": "4",
-      "M": "2",
-      "A": "12",
-      "V": "7",
-      "P": "12"
+      "Takım Adı": "Alaağaçspor Kulübü B",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
     },
     {
       "Logo": "",
-      "Takım Adı": "1954 Hendek Spor Kulübü",
-      "O": "6",
-      "G": "1",
-      "M": "5",
-      "A": "7",
-      "V": "16",
-      "P": "4"
+      "Takım Adı": "Asaş Spor Kulübü",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
     },
     {
       "Logo": "",
       "Takım Adı": "Sakarya Gelişim Spor Kulübü C",
-      "O": "6",
-      "G": "1",
-      "M": "5",
-      "A": "4",
-      "V": "16",
-      "P": "3"
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
     }
   ]
 }

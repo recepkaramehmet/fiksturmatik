@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T07:53:27.025328+00:00",
+  "guncelleme": "2026-12-11T01:26:52.615986+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -60,6 +60,38 @@
       "Misafir (B)": "Serdivan Belediyesi Spor Kulübü B",
       "Set Sonuçları": "(25-23) (25-21) (25-21)",
       "Dk.": "90",
+      "C": "B",
+      "Küme": "KKSL",
+      "Ktg": "KK",
+      "Tür": "CF",
+      "Gr": "A"
+    },
+    {
+      "Tarih": "11.12.2026",
+      "Salon": "Atatürk Ss",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Serdivan Belediyesi Spor Kulübü B",
+      "A": "",
+      "B": "",
+      "Misafir (B)": "Kargenç Çevre Ve Spor Kulübü A",
+      "Set Sonuçları": "",
+      "Dk.": "",
+      "C": "B",
+      "Küme": "KKSL",
+      "Ktg": "KK",
+      "Tür": "CF",
+      "Gr": "A"
+    },
+    {
+      "Tarih": "11.12.2026",
+      "Salon": "Atatürk Ss",
+      "Saat": "20:30",
+      "Ev Sahibi (A)": "Serdivan Belediyesi Spor Kulübü A",
+      "A": "",
+      "B": "",
+      "Misafir (B)": "Sakarya Gelişim Spor Kulübü D",
+      "Set Sonuçları": "",
+      "Dk.": "",
       "C": "B",
       "Küme": "KKSL",
       "Ktg": "KK",
@@ -198,42 +230,42 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
+      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
       "O": "6",
-      "G": "6",
-      "M": "0",
-      "A": "18",
-      "V": "2",
-      "P": "17"
+      "G": "5",
+      "M": "1",
+      "A": "15",
+      "V": "8",
+      "P": "14"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü A",
+      "Takım Adı": "Asaş Spor Kulübü",
       "O": "6",
       "G": "4",
       "M": "2",
-      "A": "12",
-      "V": "7",
+      "A": "15",
+      "V": "9",
       "P": "12"
     },
     {
       "Logo": "",
-      "Takım Adı": "1954 Hendek Spor Kulübü",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
       "O": "6",
-      "G": "1",
-      "M": "5",
-      "A": "7",
-      "V": "16",
-      "P": "4"
+      "G": "2",
+      "M": "4",
+      "A": "10",
+      "V": "12",
+      "P": "7"
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü C",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü B",
       "O": "6",
       "G": "1",
       "M": "5",
       "A": "4",
-      "V": "16",
+      "V": "15",
       "P": "3"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-11T01:26:52.615986+00:00",
+  "guncelleme": "2026-12-11T17:05:20.315333+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -89,7 +89,7 @@
       "Ev Sahibi (A)": "Serdivan Belediyesi Spor Kulübü A",
       "A": "",
       "B": "",
-      "Misafir (B)": "Sakarya Gelişim Spor Kulübü D",
+      "Misafir (B)": "Sakarya Gelişim Spor Kulübü A",
       "Set Sonuçları": "",
       "Dk.": "",
       "C": "B",
@@ -230,43 +230,43 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü A",
       "O": "6",
-      "G": "5",
-      "M": "1",
-      "A": "15",
-      "V": "8",
-      "P": "14"
+      "G": "6",
+      "M": "0",
+      "A": "18",
+      "V": "0",
+      "P": "18"
     },
     {
       "Logo": "",
-      "Takım Adı": "Asaş Spor Kulübü",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü D",
       "O": "6",
       "G": "4",
       "M": "2",
-      "A": "15",
-      "V": "9",
-      "P": "12"
+      "A": "12",
+      "V": "10",
+      "P": "10"
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
+      "Takım Adı": "Alaağaçspor Kulübü",
       "O": "6",
       "G": "2",
       "M": "4",
       "A": "10",
       "V": "12",
-      "P": "7"
+      "P": "8"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü B",
+      "Takım Adı": "Fener Akademi Spor Kulübü",
       "O": "6",
-      "G": "1",
-      "M": "5",
-      "A": "4",
-      "V": "15",
-      "P": "3"
+      "G": "0",
+      "M": "6",
+      "A": "0",
+      "V": "18",
+      "P": "0"
     }
   ]
 }

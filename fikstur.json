@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T23:25:37.181304+00:00",
+  "guncelleme": "2026-12-13T01:06:05.731378+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -695,52 +695,62 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "8",
-      "G": "8",
-      "M": "0",
-      "A": "24",
-      "V": "2",
-      "P": "23"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Asaş Spor Kulübü",
-      "O": "8",
-      "G": "6",
-      "M": "2",
-      "A": "20",
-      "V": "9",
-      "P": "18"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü",
-      "O": "8",
-      "G": "4",
-      "M": "4",
-      "A": "15",
-      "V": "12",
-      "P": "13"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Erenler Anadolu Voleybol S.K",
-      "O": "8",
-      "G": "2",
-      "M": "6",
-      "A": "6",
-      "V": "18",
-      "P": "6"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sapanca Ayyıldız Spor Kulübü",
-      "O": "8",
+      "Takım Adı": "1954 Hendek Spor Kulübü",
+      "O": "0",
       "G": "0",
-      "M": "8",
+      "M": "0",
       "A": "0",
-      "V": "24",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Fener Akademi Spor Kulübü",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
+      "P": "0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü A",
+      "O": "0",
+      "G": "0",
+      "M": "0",
+      "A": "0",
+      "V": "0",
       "P": "0"
     }
   ]

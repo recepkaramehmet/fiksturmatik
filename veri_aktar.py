@@ -61,10 +61,27 @@ if not maclar:
 def anahtar(m):
     return tuple(' '.join(m.get(k, '').split()).casefold() for k in ('Tarih', 'Saat', 'Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr'))
 
+# Keep prior weeks; current source wins for matching records.
+arsiv = Path('fikstur.json')
+eski = json.loads(arsiv.read_text(encoding='utf-8')) if arsiv.exists() else {}
+def kimlik(m):
+    return tuple(' '.join(m.get(k, '').split()).casefold() for k in ('Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr', 'Küme', 'Tür', 'C'))
+def tarih(m):
+    return datetime.strptime(m['Tarih'], '%d.%m.%Y')
+def sonuc(m):
+    return bool(m.get('A', '').strip() and m.get('B', '').strip())
 birlesik = {}
+for m in eski.get('maclar', []):
+    birlesik[anahtar(m)] = m
 for m in maclar:
     k = anahtar(m)
-    if k not in birlesik or (m.get('A', '').strip() and m.get('B', '').strip()):
+    adaylar = [a for a, v in birlesik.items() if a != k and kimlik(v) == kimlik(m) and not sonuc(v) and abs((tarih(v)-tarih(m)).days) <= 7]
+    if k not in birlesik and len(adaylar) == 1:
+        del birlesik[adaylar[0]]
+    if k in birlesik and sonuc(birlesik[k]) and not sonuc(m):
+        continue
+    k = anahtar(m)
+    if True:
         birlesik[k] = m
 maclar = sorted(birlesik.values(), key=lambda m: (datetime.strptime(m['Tarih'], '%d.%m.%Y'), m.get('Saat', '')))
 

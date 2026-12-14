@@ -29,72 +29,94 @@ def tablo_oku(tablo):
             yield [satir.get(j, '') for j in range(max(satir)+1)]
 
 
-url = 'https://sakarya.voleyboliltemsilciligi.com/MacTakvimi'
-with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60) as response:
-    takvim = response.read()
-soup = BeautifulSoup(Path('sakarya.html').read_bytes(), 'html.parser')
-takvim_soup = BeautifulSoup(takvim, 'html.parser')
-maclar, puanlar = [], []
+def kaynak_oku(ad):
+    url = 'https://sakarya.voleyboliltemsilciligi.com/' + ad
+    with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Cache-Control': 'no-cache'}), timeout=40) as response:
+        return response.read()
 
-for tablo in soup.find_all('table') + takvim_soup.find_all('table'):
-    satirlar = list(tablo_oku(tablo))
-    if not satirlar:
-        continue
-    baslik = satirlar[0]
-    for satir in satirlar[1:]:
-        if len(satir) != len(baslik):
+
+def oku(html):
+    maclar, puanlar = [], []
+    takma_ad = {'Ev Sahibi': 'Ev Sahibi (A)', 'Misafir': 'Misafir (B)', 'G': 'Gr', 'Ktg.': 'Ktg'}
+    for tablo in BeautifulSoup(html, 'html.parser').find_all('table'):
+        satirlar = list(tablo_oku(tablo))
+        if not satirlar:
             continue
-        if 'Ev Sahibi (A)' in baslik and 'Tarih' in baslik:
-            kayit = dict(zip(baslik, satir))
+        baslik = satirlar[0]
+        for satir in satirlar[1:]:
+            if len(satir) != len(baslik):
+                continue
+            if 'Takım Adı' in baslik and 'P' in baslik:
+                puanlar.append(dict(zip(baslik, satir)))
+                continue
+            # The program has no scores; ignore unclassified secondary tables.
+            k = {takma_ad.get(b, b): v for b, v in zip(baslik, satir)}
+            if not all(k.get(f) for f in ('Tarih', 'Saat', 'Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr')):
+                continue
             try:
-                datetime.strptime(kayit['Tarih'], '%d.%m.%Y')
+                datetime.strptime(k['Tarih'] + ' ' + k['Saat'], '%d.%m.%Y %H:%M')
             except ValueError:
                 continue
-            if kayit.get('Ev Sahibi (A)') and kayit.get('Misafir (B)'):
-                maclar.append(kayit)
-        elif 'Takım Adı' in baslik and 'P' in baslik:
-            puanlar.append(dict(zip(baslik, satir)))
+            maclar.append(k)
+    return maclar, puanlar
 
-if not maclar:
-    raise RuntimeError('Mac verisi bulunamadi; eski veri korunuyor.')
 
-def anahtar(m):
-    return tuple(' '.join(m.get(k, '').split()).casefold() for k in ('Tarih', 'Saat', 'Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr'))
+def norm(x):
+    from unicodedata import normalize, combining
+    s = normalize('NFKD', str(x).casefold().replace('ı', 'i'))
+    return ' '.join(''.join(c for c in s if not combining(c)).split())
 
-# Keep prior weeks; current source wins for matching records.
-arsiv = Path('fikstur.json')
-eski = json.loads(arsiv.read_text(encoding='utf-8')) if arsiv.exists() else {}
+
 def kimlik(m):
-    return tuple(' '.join(m.get(k, '').split()).casefold() for k in ('Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr', 'Küme', 'Tür', 'C'))
+    return tuple(norm(m.get(k, '')) for k in ('Ev Sahibi (A)', 'Misafir (B)', 'Ktg', 'Gr', 'Küme', 'Tür', 'C'))
+
+
 def tarih(m):
     return datetime.strptime(m['Tarih'], '%d.%m.%Y')
+
+
 def sonuc(m):
-    return bool(m.get('A', '').strip() and m.get('B', '').strip())
-birlesik = {}
-for m in eski.get('maclar', []):
-    birlesik[anahtar(m)] = m
-for m in maclar:
-    k = anahtar(m)
-    adaylar = [a for a, v in birlesik.items() if a != k and kimlik(v) == kimlik(m) and not sonuc(v) and abs((tarih(v)-tarih(m)).days) <= 7]
-    if k not in birlesik and len(adaylar) == 1:
-        del birlesik[adaylar[0]]
-    if k in birlesik and sonuc(birlesik[k]) and not sonuc(m):
-        continue
-    k = anahtar(m)
-    if True:
-        birlesik[k] = m
-maclar = sorted(birlesik.values(), key=lambda m: (datetime.strptime(m['Tarih'], '%d.%m.%Y'), m.get('Saat', '')))
+    return all(str(m.get(k, '')).strip().isdigit() for k in ('A', 'B'))
 
-veri = {
-    'guncelleme': datetime.now(timezone.utc).isoformat(),
-    'kaynak': 'Sakarya Voleybol Il Temsilciligi',
-    'maclar': maclar,
-    'puanlar': puanlar
-}
 
-Path('fikstur.json').write_text(
-    json.dumps(veri, ensure_ascii=False, indent=2),
-    encoding='utf-8'
-)
+def birlestir(eski, *kaynaklar):
+    def anahtar(m):
+        return kimlik(m), m['Tarih'], m.get('Saat', '')
+    rows = {anahtar(m): m for m in eski}
+    for kaynak in kaynaklar:
+        batch = {anahtar(m): m for m in kaynak}
+        for k, m in batch.items():
+            if k in rows and sonuc(rows[k]) and not sonuc(m):
+                continue
+            # Only reconcile an unambiguous move; preserve distinct games
+            # visible together in the same source and historical results.
+            aday = [a for a, v in rows.items() if a != k and a not in batch and a[0] == k[0]
+                    and not sonuc(v) and abs((tarih(v) - tarih(m)).days) <= 7]
+            yeni = [a for a, v in batch.items() if a[0] == k[0] and abs((tarih(v) - tarih(m)).days) <= 7]
+            if len(aday) == 1 and len(yeni) == 1:
+                prev = rows.pop(aday[0])
+                m = {**prev, **m}
+            rows[k] = {**rows.get(k, {}), **m}
+    return sorted(rows.values(), key=lambda m: (tarih(m), m.get('Saat', '')))
 
-print(f'{len(maclar)} mac, {len(puanlar)} puan satiri aktarildi.')
+
+def main():
+    ana, puanlar = oku(Path('sakarya.html').read_bytes())
+    if not ana:
+        raise RuntimeError('Mac verisi bulunamadi; eski veri korunuyor.')
+    takvim, _ = oku(kaynak_oku('MacTakvimi'))
+    program, _ = oku(kaynak_oku('MusabakaProgram'))
+    if not program:
+        raise RuntimeError('Mac Programi bos; eski veri korunuyor.')
+    arsiv = Path('fikstur.json')
+    eski = json.loads(arsiv.read_text(encoding='utf-8')) if arsiv.exists() else {}
+    maclar = birlestir(eski.get('maclar', []), takvim, ana, program)
+    veri = {'guncelleme': datetime.now(timezone.utc).isoformat(),
+            'kaynak': 'Sakarya Voleybol Il Temsilciligi',
+            'maclar': maclar, 'puanlar': puanlar or eski.get('puanlar', [])}
+    arsiv.write_text(json.dumps(veri, ensure_ascii=False, indent=2), encoding='utf-8')
+    print(f'{len(maclar)} mac, {len(veri["puanlar"])} puan satiri aktarildi.')
+
+
+if __name__ == '__main__':
+    main()

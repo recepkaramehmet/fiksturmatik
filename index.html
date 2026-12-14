@@ -5,7 +5,7 @@ function officialView(){
  const norm=x=>String(x??'').toLocaleLowerCase('tr-TR').replace(/\s+/g,' ').trim();
  const f=$('filter').value; const [club,cat]=f.split(' – ');
  const codes={'Genç':'GK','Yıldız':'YK','Küçük':'KK','Midi':'MdK','Mini':'MnK'};
- const isTvf=r=>r.kaynak==='TVF'; const isSerdivan=r=>[r['Ev Sahibi (A)'],r['Misafir (B)']].some(x=>/serdivan (?:bld\.?|belediyesi|belediyespor)/.test(norm(x))); const matchTeam=r=>isTvf(r)?isSerdivan(r)&&(!f||cat==='2. Lig / 10. Grup'):!f||(codes[cat]===r.Ktg&&[r['Ev Sahibi (A)'],r['Misafir (B)']].some(x=>norm(x).includes(norm(club))));
+ const isTvf=r=>r.kaynak==='TVF'; const isSerdivan=r=>[r['Ev Sahibi (A)'],r['Misafir (B)']].some(x=>/serdivan (?:bld\.?|belediyesi|belediyespor)/.test(norm(x))); const matchTeam=r=>isTvf(r)?isSerdivan(r)&&(!f||cat==='2. Lig / 10. Grup'):['GK','YK','KK','MdK','MnK'].includes(r.Ktg)&&r.C!=='E'&&[r['Ev Sahibi (A)'],r['Misafir (B)']].some(x=>norm(x).includes('sakarya gelişim')||/serdivan (?:bld\.?|belediyesi|belediyespor)/.test(norm(x)))&&(!f||(codes[cat]===r.Ktg&&[r['Ev Sahibi (A)'],r['Misafir (B)']].some(x=>norm(x).includes(norm(club))||(club==='Serdivan Belediyesi'&&/serdivan (?:bld\.?|belediyesi|belediyespor)/.test(norm(x))))));
  const empty='<p class="muted">Bu görünüm için doğrulanmış kayıt yok.</p>';
  if(tab==='Puan durumu'){
  const local=official.puanlar.filter(r=>!isTvf(r)&&cat!=='2. Lig / 10. Grup'&&(!f||(r.Ktg?codes[cat]===r.Ktg:true)&&norm(r['Takım Adı']).includes(norm(club))));
@@ -19,7 +19,7 @@ function officialView(){
  const result=r=>/^[0-3]$/.test(String(r.A))&&/^[0-3]$/.test(String(r.B))&&Math.max(Number(r.A),Number(r.B))===3&&Number(r.A)!==Number(r.B);
  const own=n=>norm(n).includes('sakarya gelişim')||norm(n).includes('serdivan bld')||norm(n).includes('serdivan belediye');
  const outcome=r=>{if(!result(r))return '';const a=own(r['Ev Sahibi (A)']),b=own(r['Misafir (B)']);return a===b?'':(a?Number(r.A)>Number(r.B):Number(r.B)>Number(r.A))?'win':'loss';};
- if(tab==='Sezon istatistikleri')return seasonStats(official.maclar);
+ if(tab==='Sezon istatistikleri')return seasonStats(official.maclar.filter(matchTeam));
  if(!['Yaklaşan maçlar','Haftalık fikstür','Sonuçlar'].includes(tab))return '';
  const rows=official.maclar.filter(matchTeam).filter(r=>tab==='Sonuçlar'?result(r):!result(r)&&date(r)>=day&&(tab!=='Haftalık fikstür'||date(r)<=end)).sort((a,b)=>(tab==='Sonuçlar'?-1:1)*(date(a)+' '+a.Saat).localeCompare(date(b)+' '+b.Saat));
  window.shareFixtureText=['🏐 FİKSTÜRMATİK • '+tab,...rows.map(r=>[r.Tarih,r.Saat,r['Ev Sahibi (A)']+' – '+r['Misafir (B)'],result(r)?r.A+'-'+r.B:'',r.Salon].filter(Boolean).join(' | '))].join('\n');

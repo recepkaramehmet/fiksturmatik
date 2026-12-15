@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14T14:31:45.690441+00:00",
+  "guncelleme": "2026-12-15T12:49:11.113066+00:00",
   "maclar": [
     {
       "Tarih": "26.09.2026",
@@ -912,6 +912,19 @@
       "kaynak": "TVF"
     },
     {
+      "Tarih": "19.12.2026",
+      "Saat": "15:00",
+      "Salon": "KOCAELİ (GEBZE SPOR SALONU)",
+      "Ev Sahibi (A)": "GEBZE GENÇLİK VE SPOR",
+      "Misafir (B)": "KARABÜK GENÇLİK SPOR",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
       "Tarih": "20.12.2026",
       "Saat": "19:00",
       "Salon": "DÜZCE (18 TEMMUZ SPOR SALONU)",
@@ -952,21 +965,8 @@
     },
     {
       "Tarih": "20.12.2026",
-      "Saat": "14:00",
-      "Salon": "KOCAELİ (GEBZE SPOR SALONU)",
-      "Ev Sahibi (A)": "GEBZE GENÇLİK VE SPOR",
-      "Misafir (B)": "KARABÜK GENÇLİK SPOR",
-      "A": "",
-      "B": "",
-      "Set Sonuçları": "",
-      "Ktg": "2L",
-      "Gr": "10",
-      "kaynak": "TVF"
-    },
-    {
-      "Tarih": "20.12.2026",
       "Saat": "17:00",
-      "Salon": "SAKARYA (ADAPAZARI-ATATÜRK SPOR SALONU)",
+      "Salon": "SAKARYA (LÜTFÜ YAMAN SPOR SALONU)",
       "Ev Sahibi (A)": "SERDİVAN BLD. SPOR",
       "Misafir (B)": "KOCAELİ NİCOMEDİA AKADEMİ",
       "A": "",

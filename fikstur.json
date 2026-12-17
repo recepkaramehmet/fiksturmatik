@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T18:52:19.351937+00:00",
+  "guncelleme": "2026-12-17T00:53:10.961718+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -359,11 +359,11 @@
       "Salon": "Lütfü Yaman1",
       "Saat": "18:30",
       "Ev Sahibi (A)": "Kardeş Spor Kulübü",
-      "A": "",
-      "B": "",
+      "A": "0",
+      "B": "3",
       "Misafir (B)": "Alaağaçspor Kulübü A",
-      "Set Sonuçları": "",
-      "Dk.": "",
+      "Set Sonuçları": "(13-25) (14-25) (12-25)",
+      "Dk.": "60",
       "C": "B",
       "Küme": "MDKSL",
       "Ktg": "MdK",
@@ -375,11 +375,11 @@
       "Salon": "Lütfü Yaman1",
       "Saat": "20:30",
       "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü A",
-      "A": "",
-      "B": "",
+      "A": "3",
+      "B": "2",
       "Misafir (B)": "Asaş Spor Kulübü",
-      "Set Sonuçları": "",
-      "Dk.": "",
+      "Set Sonuçları": "(25-17) (22-25) (13-25) (25-23) (16-14)",
+      "Dk.": "111",
       "C": "B",
       "Küme": "MDKSL",
       "Ktg": "MdK",
@@ -1227,63 +1227,43 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
-      "O": "3",
-      "G": "3",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü A",
+      "O": "6",
+      "G": "6",
       "M": "0",
-      "A": "6",
+      "A": "18",
       "V": "0",
-      "P": "6,0"
+      "P": "18"
     },
     {
       "Logo": "",
-      "Takım Adı": "Asaş Spor Kulübü C",
-      "O": "3",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü D",
+      "O": "6",
+      "G": "4",
+      "M": "2",
+      "A": "12",
+      "V": "10",
+      "P": "10"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Alaağaçspor Kulübü",
+      "O": "6",
       "G": "2",
-      "M": "1",
-      "A": "5",
-      "V": "2",
-      "P": "5,0"
+      "M": "4",
+      "A": "10",
+      "V": "12",
+      "P": "8"
     },
     {
       "Logo": "",
-      "Takım Adı": "Çakır Akademi Spor Kulübü",
-      "O": "3",
-      "G": "2",
-      "M": "1",
-      "A": "4",
-      "V": "2",
-      "P": "5,0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Marmara Yıldız  Spor Kulübü B",
-      "O": "3",
-      "G": "1",
-      "M": "2",
-      "A": "2",
-      "V": "5",
-      "P": "4,0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Alaağaçspor Kulübü C",
-      "O": "2",
+      "Takım Adı": "Fener Akademi Spor Kulübü",
+      "O": "6",
       "G": "0",
-      "M": "2",
+      "M": "6",
       "A": "0",
-      "V": "4",
-      "P": "2,0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sapanca Ayyıldız Spor Kulübü B",
-      "O": "2",
-      "G": "0",
-      "M": "2",
-      "A": "0",
-      "V": "4",
-      "P": "2,0"
+      "V": "18",
+      "P": "0"
     }
   ]
 }

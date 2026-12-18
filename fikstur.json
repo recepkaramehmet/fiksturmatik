@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T08:42:42.546923+00:00",
+  "guncelleme": "2026-12-18T15:42:39.142679+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -455,11 +455,11 @@
       "Salon": "Lütfü Yaman1",
       "Saat": "18:30",
       "Ev Sahibi (A)": "Sakarya  Voleybol Spor Kulübü",
-      "A": "",
-      "B": "",
+      "A": "3",
+      "B": "0",
       "Misafir (B)": "Sakarya Gelişim Spor Kulübü A",
-      "Set Sonuçları": "",
-      "Dk.": "",
+      "Set Sonuçları": "(25-20) (25-15) (25-15)",
+      "Dk.": "220",
       "C": "B",
       "Küme": "MDKSL",
       "Ktg": "MdK",
@@ -735,7 +735,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "21.12.2026",
@@ -750,7 +751,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "21.12.2026",
@@ -765,7 +767,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "22.12.2026",
@@ -780,7 +783,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "22.12.2026",
@@ -795,7 +799,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "23.12.2026",
@@ -810,7 +815,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "23.12.2026",
@@ -825,7 +831,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "24.12.2026",
@@ -840,7 +847,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "24.12.2026",
@@ -855,7 +863,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "24.12.2026",
@@ -870,7 +879,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "24.12.2026",
@@ -885,7 +895,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "25.12.2026",
@@ -900,7 +911,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "25.12.2026",
@@ -915,7 +927,8 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -930,7 +943,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -945,7 +959,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "C"
+      "Gr": "C",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -960,7 +975,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -975,7 +991,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "C"
+      "Gr": "C",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -990,7 +1007,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "D"
+      "Gr": "D",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -1005,7 +1023,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "D"
+      "Gr": "D",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -1020,7 +1039,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "D"
+      "Gr": "D",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -1035,7 +1055,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "Dk.": ""
     },
     {
       "Tarih": "26.12.2026",
@@ -1050,7 +1071,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "27.12.2026",
@@ -1065,7 +1087,8 @@
       "Küme": "2LK",
       "Ktg": "BYK",
       "Tür": "GR",
-      "Gr": "10"
+      "Gr": "10",
+      "Dk.": ""
     },
     {
       "Tarih": "27.12.2026",
@@ -1080,7 +1103,8 @@
       "Küme": "MNKSL",
       "Ktg": "MnK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "27.12.2026",
@@ -1095,7 +1119,8 @@
       "Küme": "2LE",
       "Ktg": "BYK",
       "Tür": "GR",
-      "Gr": "2"
+      "Gr": "2",
+      "Dk.": ""
     },
     {
       "Tarih": "27.12.2026",
@@ -1110,7 +1135,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "27.12.2026",
@@ -1125,7 +1151,8 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "Dk.": ""
     },
     {
       "Tarih": "28.12.2026",
@@ -1137,7 +1164,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "28.12.2026",
@@ -1149,7 +1180,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "29.12.2026",
@@ -1161,7 +1196,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "29.12.2026",
@@ -1173,7 +1212,11 @@
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "30.12.2026",
@@ -1185,7 +1228,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "30.12.2026",
@@ -1197,7 +1244,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "30.12.2026",
@@ -1209,7 +1260,11 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "B"
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     },
     {
       "Tarih": "30.12.2026",
@@ -1221,49 +1276,73 @@
       "Küme": "MDKSL",
       "Ktg": "MdK",
       "Tür": "GR",
-      "Gr": "A"
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "6",
-      "G": "5",
-      "M": "1",
-      "A": "15",
-      "V": "8",
-      "P": "14"
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
+      "O": "3",
+      "G": "3",
+      "M": "0",
+      "A": "6",
+      "V": "0",
+      "P": "6,0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Asaş Spor Kulübü",
-      "O": "6",
-      "G": "4",
-      "M": "2",
-      "A": "15",
-      "V": "9",
-      "P": "12"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
-      "O": "6",
+      "Takım Adı": "Asaş Spor Kulübü C",
+      "O": "3",
       "G": "2",
-      "M": "4",
-      "A": "10",
-      "V": "12",
-      "P": "7"
+      "M": "1",
+      "A": "5",
+      "V": "2",
+      "P": "5,0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü B",
-      "O": "6",
-      "G": "1",
-      "M": "5",
+      "Takım Adı": "Çakır Akademi Spor Kulübü",
+      "O": "3",
+      "G": "2",
+      "M": "1",
       "A": "4",
-      "V": "15",
-      "P": "3"
+      "V": "2",
+      "P": "5,0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Marmara Yıldız  Spor Kulübü B",
+      "O": "3",
+      "G": "1",
+      "M": "2",
+      "A": "2",
+      "V": "5",
+      "P": "4,0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Alaağaçspor Kulübü C",
+      "O": "2",
+      "G": "0",
+      "M": "2",
+      "A": "0",
+      "V": "4",
+      "P": "2,0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sapanca Ayyıldız Spor Kulübü B",
+      "O": "2",
+      "G": "0",
+      "M": "2",
+      "A": "0",
+      "V": "4",
+      "P": "2,0"
     }
   ]
 }

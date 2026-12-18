@@ -2,6 +2,7 @@ import json
 from urllib.request import Request, urlopen
 from pathlib import Path
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
 
@@ -111,6 +112,12 @@ def main():
     arsiv = Path('fikstur.json')
     eski = json.loads(arsiv.read_text(encoding='utf-8')) if arsiv.exists() else {}
     maclar = birlestir(eski.get('maclar', []), takvim, ana, program)
+    simdi = datetime.now(ZoneInfo('Europe/Istanbul'))
+    for m in maclar:
+        baslangic = datetime.strptime(m['Tarih'] + ' ' + m['Saat'], '%d.%m.%Y %H:%M').replace(tzinfo=ZoneInfo('Europe/Istanbul'))
+        if baslangic > simdi:
+            for alan in ('A', 'B', 'Set Sonuçları', 'Dk.'):
+                m[alan] = ''
     veri = {'guncelleme': datetime.now(timezone.utc).isoformat(),
             'kaynak': 'Sakarya Voleybol Il Temsilciligi',
             'maclar': maclar, 'puanlar': puanlar or eski.get('puanlar', [])}

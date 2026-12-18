@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T01:33:20.009306+00:00",
+  "guncelleme": "2026-12-18T08:29:13.627565+00:00",
   "maclar": [
     {
       "Tarih": "26.09.2026",
@@ -1177,6 +1177,58 @@
       "Salon": "DÜZCE (18 TEMMUZ SPOR SALONU)",
       "Ev Sahibi (A)": "DÜZCE VOLEYBOL",
       "Misafir (B)": "SERDİVAN BLD. SPOR",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "17.01.2027",
+      "Saat": "15:00",
+      "Salon": "KARABÜK (MERKEZ SPOR SALONU)",
+      "Ev Sahibi (A)": "KARABÜK GENÇLİK SPOR",
+      "Misafir (B)": "DÜZCE 1907 SPOR",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "17.01.2027",
+      "Saat": "18:00",
+      "Salon": "KOCAELİ (BAŞİSKELE SPOR SALONU)",
+      "Ev Sahibi (A)": "SİYAH KUĞULAR VOLEYBOL",
+      "Misafir (B)": "BOLU ATATÜRK ANADOLU LİSESİ",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "17.01.2027",
+      "Saat": "14:00",
+      "Salon": "KOCAELİ (GEBZE SPOR SALONU)",
+      "Ev Sahibi (A)": "GEBZE GENÇLİK VE SPOR",
+      "Misafir (B)": "KOCAELİ NİCOMEDİA AKADEMİ",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "17.01.2027",
+      "Saat": "16:00",
+      "Salon": "KOCAELİ (HERGELECİ İBRAHİM SPOR SALONU)",
+      "Ev Sahibi (A)": "BÜYÜK KARTEPE SPOR",
+      "Misafir (B)": "KOCAELİ VOLEYBOL AKADEMİ",
       "A": "",
       "B": "",
       "Set Sonuçları": "",

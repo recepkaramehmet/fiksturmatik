@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T22:56:41.040113+00:00",
+  "guncelleme": "2026-12-20T01:49:29.135933+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1382,63 +1382,63 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Fener Akademi Spor Kulübü",
-      "O": "2",
-      "G": "2",
+      "Takım Adı": "Asaş Spor Kulübü A",
+      "O": "3",
+      "G": "3",
+      "M": "0",
+      "A": "6",
+      "V": "0",
+      "P": "6,0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Alaağaçspor Kulübü B",
+      "O": "3",
+      "G": "3",
       "M": "0",
       "A": "6",
       "V": "1",
-      "P": "6"
+      "P": "6,0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Alaağaçspor Kulübü A",
-      "O": "1",
-      "G": "1",
-      "M": "0",
-      "A": "3",
-      "V": "0",
-      "P": "3"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
-      "O": "2",
-      "G": "1",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü C",
+      "O": "3",
+      "G": "2",
       "M": "1",
       "A": "4",
       "V": "3",
-      "P": "3"
+      "P": "5,0"
     },
     {
       "Logo": "",
-      "Takım Adı": "1954 Hendek Spor Kulübü B",
-      "O": "2",
+      "Takım Adı": "Kardeş Spor Kulübü A",
+      "O": "3",
       "G": "1",
-      "M": "1",
-      "A": "3",
-      "V": "3",
-      "P": "3"
+      "M": "2",
+      "A": "2",
+      "V": "4",
+      "P": "4,0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kardeş Spor Kulübü",
-      "O": "2",
+      "Takım Adı": "Sakarya Ada Spor",
+      "O": "3",
       "G": "0",
-      "M": "2",
+      "M": "3",
+      "A": "2",
+      "V": "6",
+      "P": "3,0"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sapanca Ayyıldız Spor Kulübü A",
+      "O": "3",
+      "G": "0",
+      "M": "3",
       "A": "0",
       "V": "6",
-      "P": "0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
-      "O": "1",
-      "G": "0",
-      "M": "1",
-      "A": "0",
-      "V": "3",
-      "P": "0"
+      "P": "3,0"
     }
   ]
 }

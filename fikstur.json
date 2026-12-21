@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T07:48:55.845784+00:00",
+  "guncelleme": "2026-12-21T17:50:46.244968+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -740,7 +740,7 @@
     },
     {
       "Tarih": "21.12.2026",
-      "Salon": "Hendek S.S.",
+      "Salon": "Hendek Spor Salonu",
       "Saat": "19:00",
       "Ev Sahibi (A)": "1954 Hendek Spor Kulübü",
       "A": "",
@@ -1441,68 +1441,84 @@
       "B": "",
       "Set Sonuçları": "",
       "Dk.": ""
+    },
+    {
+      "Tarih": "04.01.2027",
+      "Salon": "Akyazı Cevat Ayhan Ss",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Asaş Spor Kulübü",
+      "Misafir (B)": "Sakarya Gelişim Spor Kulübü A",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
-      "O": "3",
-      "G": "3",
-      "M": "0",
-      "A": "6",
-      "V": "0",
-      "P": "6,0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "3",
-      "G": "3",
-      "M": "0",
-      "A": "6",
-      "V": "0",
-      "P": "6,0"
-    },
-    {
-      "Logo": "",
       "Takım Adı": "Fener Akademi Spor Kulübü",
-      "O": "3",
+      "O": "2",
       "G": "2",
+      "M": "0",
+      "A": "6",
+      "V": "1",
+      "P": "6"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Alaağaçspor Kulübü A",
+      "O": "1",
+      "G": "1",
+      "M": "0",
+      "A": "3",
+      "V": "0",
+      "P": "3"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
+      "O": "2",
+      "G": "1",
       "M": "1",
       "A": "4",
-      "V": "2",
-      "P": "5,0"
+      "V": "3",
+      "P": "3"
     },
     {
       "Logo": "",
-      "Takım Adı": "Pamukova Akademi Spor Kulubü",
-      "O": "3",
+      "Takım Adı": "1954 Hendek Spor Kulübü B",
+      "O": "2",
       "G": "1",
+      "M": "1",
+      "A": "3",
+      "V": "3",
+      "P": "3"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Kardeş Spor Kulübü",
+      "O": "2",
+      "G": "0",
       "M": "2",
-      "A": "2",
-      "V": "4",
-      "P": "4,0"
+      "A": "0",
+      "V": "6",
+      "P": "0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Net Spor Kulubü B",
-      "O": "3",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
+      "O": "1",
       "G": "0",
-      "M": "3",
+      "M": "1",
       "A": "0",
-      "V": "6",
-      "P": "3,0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Kardeş Spor Kulübü B",
-      "O": "3",
-      "G": "0",
-      "M": "3",
-      "A": "0",
-      "V": "6",
-      "P": "3,0"
+      "V": "3",
+      "P": "0"
     }
   ]
 }

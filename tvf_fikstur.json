@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-22T06:51:42.999707+00:00",
+  "guncelleme": "2026-12-22T15:58:19.471610+00:00",
   "maclar": [
     {
       "Tarih": "26.09.2026",
@@ -1229,6 +1229,71 @@
       "Salon": "KOCAELİ (HERGELECİ İBRAHİM SPOR SALONU)",
       "Ev Sahibi (A)": "BÜYÜK KARTEPE SPOR",
       "Misafir (B)": "KOCAELİ VOLEYBOL AKADEMİ",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "23.01.2027",
+      "Saat": "16:00",
+      "Salon": "DÜZCE (18 TEMMUZ SPOR SALONU)",
+      "Ev Sahibi (A)": "DÜZCE 1907 SPOR",
+      "Misafir (B)": "BOLU ATATÜRK ANADOLU LİSESİ",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "24.01.2027",
+      "Saat": "12:00",
+      "Salon": "KOCAELİ (BAŞİSKELE SPOR SALONU)",
+      "Ev Sahibi (A)": "CADENCE BOYA GÖLCÜK İHSANİYE",
+      "Misafir (B)": "SİYAH KUĞULAR VOLEYBOL",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "24.01.2027",
+      "Saat": "13:00",
+      "Salon": "KOCAELİ (ŞAMPİYON HASAN GEMİCİ SPOR SALONU)",
+      "Ev Sahibi (A)": "KOCAELİ VOLEYBOL AKADEMİ",
+      "Misafir (B)": "KARABÜK GENÇLİK SPOR",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "24.01.2027",
+      "Saat": "16:00",
+      "Salon": "KOCAELİ (ŞAMPİYON HASAN GEMİCİ SPOR SALONU)",
+      "Ev Sahibi (A)": "KOCAELİ NİCOMEDİA AKADEMİ",
+      "Misafir (B)": "BÜYÜK KARTEPE SPOR",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Ktg": "2L",
+      "Gr": "10",
+      "kaynak": "TVF"
+    },
+    {
+      "Tarih": "24.01.2027",
+      "Saat": "13:00",
+      "Salon": "SAKARYA (ADAPAZARI-ATATÜRK SPOR SALONU)",
+      "Ev Sahibi (A)": "SERDİVAN BLD. SPOR",
+      "Misafir (B)": "GEBZE GENÇLİK VE SPOR",
       "A": "",
       "B": "",
       "Set Sonuçları": "",

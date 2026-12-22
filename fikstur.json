@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T17:50:46.244968+00:00",
+  "guncelleme": "2026-12-22T00:24:02.980954+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -727,48 +727,48 @@
       "Salon": "Lütfü Yaman1",
       "Saat": "18:30",
       "Ev Sahibi (A)": "Saraçhane 54 Spor Kulübü",
-      "A": "",
-      "B": "",
+      "A": "3",
+      "B": "1",
       "Misafir (B)": "Alaağaçspor Kulübü",
-      "Set Sonuçları": "",
+      "Set Sonuçları": "(25-19) (21-25) (25-20) (25-15)",
       "C": "B",
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
       "Gr": "B",
-      "Dk.": ""
+      "Dk.": "145"
     },
     {
       "Tarih": "21.12.2026",
       "Salon": "Hendek Spor Salonu",
       "Saat": "19:00",
       "Ev Sahibi (A)": "1954 Hendek Spor Kulübü",
-      "A": "",
-      "B": "",
+      "A": "0",
+      "B": "3",
       "Misafir (B)": "Sakarya Gelişim Spor Kulübü A",
-      "Set Sonuçları": "",
+      "Set Sonuçları": "(11-25) (16-25) (21-25)",
       "C": "B",
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
       "Gr": "A",
-      "Dk.": ""
+      "Dk.": "80"
     },
     {
       "Tarih": "21.12.2026",
       "Salon": "Lütfü Yaman1",
       "Saat": "20:30",
       "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü C",
-      "A": "",
-      "B": "",
+      "A": "0",
+      "B": "3",
       "Misafir (B)": "Serdivan Belediyesi Spor Kulübü B",
-      "Set Sonuçları": "",
+      "Set Sonuçları": "(15-25) (16-25) (17-25)",
       "C": "B",
       "Küme": "YKSL",
       "Ktg": "YK",
       "Tür": "GR",
       "Gr": "B",
-      "Dk.": ""
+      "Dk.": "96"
     },
     {
       "Tarih": "22.12.2026",
@@ -1462,63 +1462,43 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Fener Akademi Spor Kulübü",
-      "O": "2",
-      "G": "2",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
+      "O": "6",
+      "G": "6",
       "M": "0",
-      "A": "6",
-      "V": "1",
-      "P": "6"
+      "A": "18",
+      "V": "2",
+      "P": "17"
     },
     {
       "Logo": "",
-      "Takım Adı": "Alaağaçspor Kulübü A",
-      "O": "1",
-      "G": "1",
-      "M": "0",
-      "A": "3",
-      "V": "0",
-      "P": "3"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
-      "O": "2",
-      "G": "1",
-      "M": "1",
-      "A": "4",
-      "V": "3",
-      "P": "3"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "1954 Hendek Spor Kulübü B",
-      "O": "2",
-      "G": "1",
-      "M": "1",
-      "A": "3",
-      "V": "3",
-      "P": "3"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Kardeş Spor Kulübü",
-      "O": "2",
-      "G": "0",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü A",
+      "O": "6",
+      "G": "4",
       "M": "2",
-      "A": "0",
-      "V": "6",
-      "P": "0"
+      "A": "12",
+      "V": "7",
+      "P": "12"
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
-      "O": "1",
-      "G": "0",
-      "M": "1",
-      "A": "0",
-      "V": "3",
-      "P": "0"
+      "Takım Adı": "1954 Hendek Spor Kulübü",
+      "O": "6",
+      "G": "1",
+      "M": "5",
+      "A": "7",
+      "V": "16",
+      "P": "4"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü C",
+      "O": "6",
+      "G": "1",
+      "M": "5",
+      "A": "4",
+      "V": "16",
+      "P": "3"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T08:42:42.995354+00:00",
+  "guncelleme": "2026-12-24T16:22:43.115438+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1556,6 +1556,22 @@
     },
     {
       "Tarih": "06.01.2027",
+      "Salon": "Lütfü Yaman1",
+      "Saat": "17:00",
+      "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü A",
+      "Misafir (B)": "Sakarya Gelişim Spor Kulübü C",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
+    },
+    {
+      "Tarih": "06.01.2027",
       "Salon": "Karasu Atatürk S.S.",
       "Saat": "18:30",
       "Ev Sahibi (A)": "Kargenç Çevre Ve Spor Kulübü",
@@ -1601,87 +1617,95 @@
       "B": "",
       "Set Sonuçları": "",
       "Dk.": ""
+    },
+    {
+      "Tarih": "07.01.2027",
+      "Salon": "Hendek S.S.",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "1954 Hendek Spor Kulübü A",
+      "Misafir (B)": "Sakarya  Voleybol Spor Kulübü",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
+    },
+    {
+      "Tarih": "07.01.2027",
+      "Salon": "Lütfü Yaman1",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Serdivan Belediyesi Spor Kulübü A",
+      "Misafir (B)": "Sakarya  Voleybol Spor Kulübü",
+      "C": "B",
+      "Küme": "YKSL",
+      "Ktg": "YK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
+    },
+    {
+      "Tarih": "07.01.2027",
+      "Salon": "Akyazı Cevat Ayhan Ss",
+      "Saat": "19:00",
+      "Ev Sahibi (A)": "Alaağaçspor Kulübü",
+      "Misafir (B)": "Asaş Spor Kulübü",
+      "C": "B",
+      "Küme": "YKSL",
+      "Ktg": "YK",
+      "Tür": "GR",
+      "Gr": "B",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Serdivan Belediyesi Spor Kulübü A",
-      "O": "3",
-      "G": "3",
-      "M": "0",
-      "A": "9",
-      "V": "0",
-      "P": "9"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
-      "O": "3",
-      "G": "2",
-      "M": "1",
-      "A": "6",
-      "V": "4",
-      "P": "6"
-    },
-    {
-      "Logo": "",
       "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
-      "O": "3",
-      "G": "2",
-      "M": "1",
-      "A": "6",
-      "V": "4",
-      "P": "6"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü A",
-      "O": "3",
-      "G": "1",
-      "M": "2",
-      "A": "3",
-      "V": "8",
-      "P": "2"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "1",
-      "G": "0",
-      "M": "1",
-      "A": "2",
-      "V": "3",
-      "P": "1"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Asaş Spor Kulübü",
-      "O": "1",
-      "G": "0",
-      "M": "1",
-      "A": "1",
-      "V": "3",
-      "P": "0"
-    },
-    {
-      "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü D",
-      "O": "1",
-      "G": "0",
-      "M": "1",
-      "A": "1",
-      "V": "3",
-      "P": "0"
+      "O": "6",
+      "G": "6",
+      "M": "0",
+      "A": "18",
+      "V": "0",
+      "P": "18"
     },
     {
       "Logo": "",
       "Takım Adı": "Sapanca Ayyıldız Spor Kulübü",
-      "O": "1",
+      "O": "6",
+      "G": "3",
+      "M": "3",
+      "A": "11",
+      "V": "9",
+      "P": "10"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Vizyon Gelişim Spor Kulübü",
+      "O": "6",
+      "G": "3",
+      "M": "3",
+      "A": "9",
+      "V": "11",
+      "P": "8"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Kardeş Spor Kulübü",
+      "O": "6",
       "G": "0",
-      "M": "1",
+      "M": "6",
       "A": "0",
-      "V": "3",
+      "V": "18",
       "P": "0"
     }
   ]

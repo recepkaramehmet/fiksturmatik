@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-24T01:48:34.830824+00:00",
+  "guncelleme": "2026-12-24T08:42:42.995354+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1606,43 +1606,83 @@
   "puanlar": [
     {
       "Logo": "",
-      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
-      "O": "6",
-      "G": "5",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü A",
+      "O": "3",
+      "G": "3",
+      "M": "0",
+      "A": "9",
+      "V": "0",
+      "P": "9"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Serdivan Belediyesi Spor Kulübü B",
+      "O": "3",
+      "G": "2",
       "M": "1",
-      "A": "15",
+      "A": "6",
+      "V": "4",
+      "P": "6"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü A",
+      "O": "3",
+      "G": "2",
+      "M": "1",
+      "A": "6",
+      "V": "4",
+      "P": "6"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü A",
+      "O": "3",
+      "G": "1",
+      "M": "2",
+      "A": "3",
       "V": "8",
-      "P": "14"
+      "P": "2"
+    },
+    {
+      "Logo": "",
+      "Takım Adı": "Sakarya  Voleybol Spor Kulübü",
+      "O": "1",
+      "G": "0",
+      "M": "1",
+      "A": "2",
+      "V": "3",
+      "P": "1"
     },
     {
       "Logo": "",
       "Takım Adı": "Asaş Spor Kulübü",
-      "O": "6",
-      "G": "4",
-      "M": "2",
-      "A": "15",
-      "V": "9",
-      "P": "12"
+      "O": "1",
+      "G": "0",
+      "M": "1",
+      "A": "1",
+      "V": "3",
+      "P": "0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Sakarya Gelişim Spor Kulübü B",
-      "O": "6",
-      "G": "2",
-      "M": "4",
-      "A": "10",
-      "V": "12",
-      "P": "7"
+      "Takım Adı": "Sakarya Gelişim Spor Kulübü D",
+      "O": "1",
+      "G": "0",
+      "M": "1",
+      "A": "1",
+      "V": "3",
+      "P": "0"
     },
     {
       "Logo": "",
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü B",
-      "O": "6",
-      "G": "1",
-      "M": "5",
-      "A": "4",
-      "V": "15",
-      "P": "3"
+      "Takım Adı": "Sapanca Ayyıldız Spor Kulübü",
+      "O": "1",
+      "G": "0",
+      "M": "1",
+      "A": "0",
+      "V": "3",
+      "P": "0"
     }
   ]
 }

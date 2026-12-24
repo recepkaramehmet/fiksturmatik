@@ -4,6 +4,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
+from puan_aktar import update_standings
 
 
 def tablo_oku(tablo):
@@ -102,7 +103,7 @@ def birlestir(eski, *kaynaklar):
 
 
 def main():
-    ana, puanlar = oku(Path('sakarya.html').read_bytes())
+    ana, _ = oku(Path('sakarya.html').read_bytes())
     if not ana:
         raise RuntimeError('Mac verisi bulunamadi; eski veri korunuyor.')
     takvim, _ = oku(kaynak_oku('MacTakvimi'))
@@ -120,7 +121,7 @@ def main():
                 m[alan] = ''
     veri = {'guncelleme': datetime.now(timezone.utc).isoformat(),
             'kaynak': 'Sakarya Voleybol Il Temsilciligi',
-            'maclar': maclar, 'puanlar': puanlar or eski.get('puanlar', [])}
+            'maclar': maclar, **update_standings(eski)}
     arsiv.write_text(json.dumps(veri, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'{len(maclar)} mac, {len(veri["puanlar"])} puan satiri aktarildi.')
 

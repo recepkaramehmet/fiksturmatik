@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25T08:53:58.920256+00:00",
+  "guncelleme": "2026-12-25T16:28:05.566724+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1697,6 +1697,22 @@
       "B": "",
       "Set Sonuçları": "",
       "Dk.": ""
+    },
+    {
+      "Tarih": "08.01.2027",
+      "Salon": "Lütfü Yaman1",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü A",
+      "Misafir (B)": "Sakarya  Voleybol Spor Kulübü",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
@@ -3161,7 +3177,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-25T08:54:14.935933+00:00",
+  "puan_guncelleme": "2026-12-25T16:28:19.941385+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"

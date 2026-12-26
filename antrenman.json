@@ -27,6 +27,13 @@
       "end": "17:00",
       "hall": "Atatürk Spor Salonu",
       "team": "Serdivan Belediyesi Voleybol"
+    },
+    {
+      "date": "2026-12-26",
+      "start": "17:30",
+      "end": "19:00",
+      "hall": "Atatürk Spor Salonu",
+      "team": "Serdivan Belediyesi Voleybol"
     }
   ]
 }

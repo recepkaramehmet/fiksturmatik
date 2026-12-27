@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-27T02:49:58.956535+00:00",
+  "guncelleme": "2026-12-27T10:03:42.264212+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1076,12 +1076,12 @@
     },
     {
       "Tarih": "27.12.2026",
-      "Salon": "ADAPAZARI-ATATÜRK S.S.",
+      "Salon": "ADAPAZARI-ATATÜRK SPOR SALONU",
       "Saat": "13:00",
-      "Ev Sahibi (A)": "SERDİVAN BLD. SPOR",
+      "Ev Sahibi (A)": "Serdivan Bld. Spor",
       "A": "",
       "B": "",
-      "Misafir (B)": "SİYAH KUĞULAR VOLEYBOL",
+      "Misafir (B)": "Siyah Kuğular Voleybol",
       "Set Sonuçları": "",
       "C": "K",
       "Küme": "2LK",
@@ -1092,7 +1092,7 @@
     },
     {
       "Tarih": "27.12.2026",
-      "Salon": "Hendek S.S.",
+      "Salon": "Hendek Spor Salonu",
       "Saat": "13:00",
       "Ev Sahibi (A)": "Marmara Yıldız  Spor Kulübü B",
       "A": "",
@@ -1821,6 +1821,22 @@
       "Ktg": "MnK",
       "Tür": "GR",
       "Gr": "C",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
+    },
+    {
+      "Tarih": "10.01.2027",
+      "Salon": "ADAPAZARI-ATATÜRK S.S.",
+      "Saat": "13:00",
+      "Ev Sahibi (A)": "SERDİVAN BLD. SPOR",
+      "Misafir (B)": "CADENCE BOYA GÖLCÜK İHSANİYE",
+      "C": "K",
+      "Küme": "2LK",
+      "Ktg": "BYK",
+      "Tür": "GR",
+      "Gr": "10",
       "A": "",
       "B": "",
       "Set Sonuçları": "",
@@ -3289,7 +3305,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-27T02:50:13.877364+00:00",
+  "puan_guncelleme": "2026-12-27T10:03:57.188055+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"

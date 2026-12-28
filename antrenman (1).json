@@ -1,0 +1,18 @@
+{
+  "antrenmanlar": [
+    {
+      "date": "2026-01-02",
+      "start": "15:30",
+      "end": "17:30",
+      "hall": "ATATÜRK SPOR SALONU",
+      "team": "Serdivan Belediyesi Voleybol"
+    },
+    {
+      "date": "2026-01-03",
+      "start": "15:30",
+      "end": "17:30",
+      "hall": "ATATÜRK SPOR SALONU",
+      "team": "Serdivan Belediyesi Voleybol"
+    }
+  ]
+}

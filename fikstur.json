@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T02:54:49.513464+00:00",
+  "guncelleme": "2026-12-29T10:45:27.011394+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1365,7 +1365,7 @@
     {
       "Tarih": "03.01.2027",
       "Salon": "Pamukova Ss",
-      "Saat": "13:00",
+      "Saat": "12:00",
       "Ev Sahibi (A)": "Pamukova Eğitim Spor Kulubü",
       "A": "",
       "B": "",
@@ -1381,7 +1381,7 @@
     {
       "Tarih": "03.01.2027",
       "Salon": "Pamukova Ss",
-      "Saat": "14:00",
+      "Saat": "13:00",
       "Ev Sahibi (A)": "Sakarya Gelişim Spor Kulübü A",
       "Misafir (B)": "Pamukova Akademi Spor Kulubü",
       "C": "B",
@@ -1899,6 +1899,22 @@
       "C": "B",
       "Küme": "YKSL",
       "Ktg": "YK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
+    },
+    {
+      "Tarih": "11.01.2027",
+      "Salon": "Hendek S.S.",
+      "Saat": "19:00",
+      "Ev Sahibi (A)": "1954 Hendek Spor Kulübü A",
+      "Misafir (B)": "Alaağaçspor Kulübü B",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
       "Tür": "GR",
       "Gr": "A",
       "A": "",
@@ -3385,7 +3401,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-29T02:55:01.599367+00:00",
+  "puan_guncelleme": "2026-12-29T10:45:42.085281+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"

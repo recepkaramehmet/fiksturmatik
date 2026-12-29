@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-29T10:45:27.011394+00:00",
+  "guncelleme": "2026-12-29T18:44:15.828165+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1937,6 +1937,22 @@
       "B": "",
       "Set Sonuçları": "",
       "Dk.": ""
+    },
+    {
+      "Tarih": "12.01.2027",
+      "Salon": "Akyazı Cevat Ayhan Ss",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Alaağaçspor Kulübü B",
+      "Misafir (B)": "Sakarya Gelişim Spor Kulübü A",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
@@ -3401,7 +3417,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-29T10:45:42.085281+00:00",
+  "puan_guncelleme": "2026-12-29T18:44:29.177226+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"

@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T07:09:16.683282+00:00",
+  "guncelleme": "2026-12-30T15:31:22.187561+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1953,6 +1953,22 @@
       "B": "",
       "Set Sonuçları": "",
       "Dk.": ""
+    },
+    {
+      "Tarih": "13.01.2027",
+      "Salon": "Akyazı Cevat Ayhan Ss",
+      "Saat": "18:30",
+      "Ev Sahibi (A)": "Asaş Spor Kulübü",
+      "Misafir (B)": "1954 Hendek Spor Kulübü A",
+      "C": "B",
+      "Küme": "MDKSL",
+      "Ktg": "MdK",
+      "Tür": "GR",
+      "Gr": "A",
+      "A": "",
+      "B": "",
+      "Set Sonuçları": "",
+      "Dk.": ""
     }
   ],
   "puanlar": [
@@ -3417,7 +3433,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-30T07:09:27.470895+00:00",
+  "puan_guncelleme": "2026-12-30T15:31:33.242517+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"

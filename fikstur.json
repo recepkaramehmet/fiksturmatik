@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T02:29:15.601611+00:00",
+  "guncelleme": "2026-12-31T09:48:50.230820+00:00",
   "kaynak": "Sakarya Voleybol Il Temsilciligi",
   "maclar": [
     {
@@ -1277,10 +1277,10 @@
       "Ktg": "MdK",
       "Tür": "GR",
       "Gr": "B",
-      "A": "",
-      "B": "",
-      "Set Sonuçları": "",
-      "Dk.": ""
+      "A": "1",
+      "B": "3",
+      "Set Sonuçları": "(11-25) (25-22) (15-25) (17-25)",
+      "Dk.": "108"
     },
     {
       "Tarih": "30.12.2026",
@@ -2901,18 +2901,38 @@
       "kaynak": "Sakarya"
     },
     {
-      "Takım Adı": "Alaağaçspor Kulübü A",
+      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
       "O": "3",
       "G": "2",
       "M": "1",
       "A": "7",
-      "V": "3",
+      "V": "4",
       "P": "6",
-      "SAV": "2.333",
-      "ASP": "233",
-      "VSP": "180",
-      "SPAV": "1.294",
+      "SAV": "1.750",
+      "ASP": "256",
+      "VSP": "198",
+      "SPAV": "1.293",
       "S": "2",
+      "Ktg": "MdK",
+      "Gr": "B",
+      "Küme": "MDKSL",
+      "Yarisma": "Midi Kızlar  B Grup",
+      "C": "B",
+      "kaynak": "Sakarya"
+    },
+    {
+      "Takım Adı": "Alaağaçspor Kulübü A",
+      "O": "4",
+      "G": "2",
+      "M": "2",
+      "A": "8",
+      "V": "6",
+      "P": "6",
+      "SAV": "1.333",
+      "ASP": "301",
+      "VSP": "277",
+      "SPAV": "1.087",
+      "S": "3",
       "Ktg": "MdK",
       "Gr": "B",
       "Küme": "MDKSL",
@@ -2932,26 +2952,6 @@
       "ASP": "291",
       "VSP": "339",
       "SPAV": "0.858",
-      "S": "3",
-      "Ktg": "MdK",
-      "Gr": "B",
-      "Küme": "MDKSL",
-      "Yarisma": "Midi Kızlar  B Grup",
-      "C": "B",
-      "kaynak": "Sakarya"
-    },
-    {
-      "Takım Adı": "Kargenç Çevre Ve Spor Kulübü",
-      "O": "2",
-      "G": "1",
-      "M": "1",
-      "A": "4",
-      "V": "3",
-      "P": "3",
-      "SAV": "1.333",
-      "ASP": "159",
-      "VSP": "130",
-      "SPAV": "1.223",
       "S": "4",
       "Ktg": "MdK",
       "Gr": "B",
@@ -3481,7 +3481,7 @@
       "kaynak": "Sakarya"
     }
   ],
-  "puan_guncelleme": "2026-12-31T02:29:30.687633+00:00",
+  "puan_guncelleme": "2026-12-31T09:49:04.817092+00:00",
   "puan_sezon": "2026-2027",
   "puan_durum": "guncel",
   "puan_kaynak": "https://sakarya.voleyboliltemsilciligi.com/PuanDurumu"
